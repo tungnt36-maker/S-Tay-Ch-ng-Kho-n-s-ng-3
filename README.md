@@ -1,6 +1,6 @@
 # Sổ tay chứng khoán – Hệ thống đánh sóng 3
 
-Sổ tay tra cứu 362 mục về phương pháp đánh sóng 3, gói gọn trong **một file HTML** (`index.html`). Mở bằng trình duyệt là dùng được, kể cả trên điện thoại.
+Sổ tay tra cứu 367 mục về phương pháp đánh sóng 3, gói gọn trong **một file HTML** (`index.html`). Mở bằng trình duyệt là dùng được, kể cả trên điện thoại.
 
 Dự án cá nhân, tổng hợp từ tài liệu tự học: Tinh hoa chứng khoán, Bài sóng 3 mạnh nhất, Hệ thống đánh sóng 3 mạnh nhất, Sóng Elliott, ghi chép Minervini.
 
