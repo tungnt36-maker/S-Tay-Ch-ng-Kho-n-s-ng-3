@@ -25,6 +25,23 @@ Mỗi mục đi theo: **vấn đề – bản chất – cách xử lý**, kèm 
 1. Tải `index.html` về và mở bằng trình duyệt; hoặc
 2. Bật **GitHub Pages** (Settings → Pages → Deploy from branch → `main` / root) để có link xem trực tiếp.
 
+## Bản tải về (offline)
+
+Thư mục `dist/` (bấm vào file → nút **Download raw file**):
+
+| File | Nội dung |
+|---|---|
+| `dist/So-tay-chung-khoan-song-3-offline.html` | **1 file HTML duy nhất** (~100 MB), nhúng sẵn 920 ảnh — tải về mở bằng trình duyệt, không cần mạng, không cần thư mục `img/`. Ảnh được nén nhẹ (WebP q75) để file vừa giới hạn 100 MB của GitHub. |
+| `dist/So-tay-chung-khoan-song-3-day-du.zip` | **Bộ đầy đủ** (~87 MB): `index.html`, `img/` (ảnh gốc), `sw.js`, `manifest.json`, `README.md`, icon. Giải nén rồi mở `index.html`. |
+
+Tạo lại bản offline sau khi sửa sổ tay:
+
+```bash
+python3 tools/build_offline.py          # ra dist/So-tay-chung-khoan-song-3-offline.html
+```
+
+Bản tạo từ ảnh gốc nặng ~119 MB (vượt 100 MB nên không đưa lên GitHub được, chỉ dùng để lưu trên máy). Muốn đẩy lên thì nén ảnh trước (ví dụ WebP chất lượng 75) vào một thư mục tạm rồi chạy với `-s <thư mục tạm>`.
+
 ## Lưu ý
 
 Nội dung chỉ để tham khảo, trao đổi kiến thức; không phải khuyến nghị đầu tư.
