@@ -28,3 +28,7 @@ Mỗi mục đi theo: **vấn đề – bản chất – cách xử lý**, kèm 
 ## Lưu ý
 
 Nội dung chỉ để tham khảo, trao đổi kiến thức; không phải khuyến nghị đầu tư.
+
+## Sổ tay phân tích kỹ thuật cơ bản
+
+Sổ tay thứ hai nằm trong thư mục [`phan-tich-ky-thuat/`](phan-tich-ky-thuat/), xem online tại https://tungnt36-maker.github.io/S-Tay-Ch-ng-Kho-n-s-ng-3/phan-tich-ky-thuat/
